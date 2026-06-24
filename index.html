@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="html-root">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EL MAGD Steel | المجد للهياكل المعدنية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ LANGUAGE GATE ============ -->
+<div id="lang-gate">
+  <div class="lang-gate-pattern" aria-hidden="true"></div>
+  <div class="lang-gate-inner">
+    <div class="lang-gate-mark"><img src="images/logo.jpg" alt="EL MAGD"></div>
+    <h1 class="lang-gate-title">EL MAGD STEEL</h1>
+    <p class="lang-gate-sub">المجد للهياكل المعدنية والتصنيع المعدني</p>
+    <div class="lang-gate-choices">
+      <button class="lang-choice" data-lang="ar" type="button">
+        <span class="lang-choice-big">العربية</span>
+        <span class="lang-choice-small">استمرار بالعربية</span>
+      </button>
+      <button class="lang-choice" data-lang="en" type="button">
+        <span class="lang-choice-big">English</span>
+        <span class="lang-choice-small">Continue in English</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- spark flash transition layer -->
+<div id="spark-flash" aria-hidden="true"></div>
+
+<!-- ============ TOP NAV ============ -->
+<header id="top-nav">
+  <div class="brand" data-goto="hero">
+    <span class="brand-mark">⚙️</span>
+    <span class="brand-name">EL MAGD</span>
+  </div>
+  <nav class="main-links" id="main-links">
+    <button data-goto="hero" type="button"><span class="i18n" data-k="nav_home"></span></button>
+    <button data-goto="about" type="button"><span class="i18n" data-k="nav_about"></span></button>
+    <button data-goto="services" type="button"><span class="i18n" data-k="nav_services"></span></button>
+    <button data-goto="gallery" type="button"><span class="i18n" data-k="nav_gallery"></span></button>
+    <button data-goto="contact" type="button"><span class="i18n" data-k="nav_contact"></span></button>
+  </nav>
+  <button id="lang-switch" type="button" title="Change language">🌐 <span id="lang-switch-label">EN</span></button>
+</header>
+
+<!-- ============ SLIDE DOTS ============ -->
+<div id="slide-dots">
+  <button class="dot" data-goto="hero" aria-label="Home"></button>
+  <button class="dot" data-goto="about" aria-label="About"></button>
+  <button class="dot" data-goto="services" aria-label="Services"></button>
+  <button class="dot" data-goto="gallery" aria-label="Gallery"></button>
+  <button class="dot" data-goto="contact" aria-label="Contact"></button>
+</div>
+
+<!-- keyboard hint -->
+<div id="key-hint"><span class="i18n" data-k="key_hint"></span></div>
+
+<!-- ============ SLIDES ============ -->
+<main id="slides">
+
+  <!-- HERO -->
+  <section class="slide" id="slide-hero" data-slide="hero">
+    <div class="slide-inner hero-inner">
+      <p class="eyebrow i18n" data-k="hero_eyebrow"></p>
+      <h1 class="hero-title i18n" data-k="hero_title"></h1>
+      <p class="hero-tagline i18n" data-k="hero_tagline"></p>
+      <div class="hero-cta">
+        <a class="btn btn-whatsapp" href="https://wa.me/201067077663" target="_blank" rel="noopener">💬 <span class="i18n" data-k="cta_whatsapp"></span></a>
+        <a class="btn btn-call" href="tel:+201033368871">📞 <span class="i18n" data-k="cta_call"></span></a>
+        <a class="btn btn-email" href="mailto:mmagdy8384@gmail.com">📧 <span class="i18n" data-k="cta_email"></span></a>
+      </div>
+      <button class="scroll-cue" data-goto="about" type="button">
+        <span class="i18n" data-k="scroll_cue"></span>
+        <span class="scroll-cue-arrow">⌄</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="slide" id="slide-about" data-slide="about">
+    <div class="slide-inner about-inner">
+      <div class="about-text">
+        <p class="eyebrow i18n" data-k="about_eyebrow"></p>
+        <h2 class="section-title i18n" data-k="about_title"></h2>
+        <p class="about-body i18n" data-k="about_body"></p>
+        <ul class="about-points">
+          <li>🔩 <span class="i18n" data-k="about_point1"></span></li>
+          <li>🏗️ <span class="i18n" data-k="about_point2"></span></li>
+          <li>🔥 <span class="i18n" data-k="about_point3"></span></li>
+        </ul>
+      </div>
+      <div class="about-media">
+        <img src="images/about/about-01-team.jpg" alt="EL MAGD team" class="zoomable" data-cat="about">
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="slide" id="slide-services" data-slide="services">
+    <div class="slide-inner services-inner">
+      <p class="eyebrow i18n" data-k="services_eyebrow"></p>
+      <h2 class="section-title i18n" data-k="services_title"></h2>
+      <div class="services-grid" id="services-grid"><!-- injected --></div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="slide" id="slide-gallery" data-slide="gallery">
+    <div class="slide-inner gallery-inner">
+      <p class="eyebrow i18n" data-k="gallery_eyebrow"></p>
+      <h2 class="section-title i18n" data-k="gallery_title"></h2>
+      <div class="gallery-filters" id="gallery-filters"><!-- injected --></div>
+      <div class="gallery-grid" id="gallery-grid"><!-- injected --></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="slide" id="slide-contact" data-slide="contact">
+    <div class="slide-inner contact-inner">
+      <p class="eyebrow i18n" data-k="contact_eyebrow"></p>
+      <h2 class="section-title i18n" data-k="contact_title"></h2>
+      <p class="contact-body i18n" data-k="contact_body"></p>
+      <div class="contact-cards">
+        <a class="contact-card" href="https://wa.me/201067077663" target="_blank" rel="noopener">
+          <span class="contact-card-icon">💬</span>
+          <span class="contact-card-label i18n" data-k="cta_whatsapp"></span>
+          <span class="contact-card-value" dir="ltr">+20 106 707 7663</span>
+        </a>
+        <a class="contact-card" href="tel:+201033368871">
+          <span class="contact-card-icon">📞</span>
+          <span class="contact-card-label i18n" data-k="cta_call"></span>
+          <span class="contact-card-value" dir="ltr">+20 103 336 8871</span>
+        </a>
+        <a class="contact-card" href="mailto:mmagdy8384@gmail.com">
+          <span class="contact-card-icon">📧</span>
+          <span class="contact-card-label i18n" data-k="cta_email"></span>
+          <span class="contact-card-value" dir="ltr">mmagdy8384@gmail.com</span>
+        </a>
+      </div>
+      <p class="footer-note i18n" data-k="footer_note"></p>
+ <div class="map-card">
+  <div class="map-label">📍 <span class="i18n" data-k="map_label"></span></div>
+  <div class="map-wrap">
+    <iframe
+      src="https://www.google.com/maps?q=30.4429794,30.622415&output=embed"
+      width="100%" height="220" style="border:0;" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+  <p class="map-address i18n" data-k="map_address"></p>
+</div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ LIGHTBOX ============ -->
+<div id="lightbox">
+  <button id="lightbox-close" type="button" aria-label="Close">✕</button>
+  <button id="lightbox-prev" class="lightbox-nav" type="button" aria-label="Previous">‹</button>
+  <img id="lightbox-img" src="" alt="">
+  <button id="lightbox-next" class="lightbox-nav" type="button" aria-label="Next">›</button>
+  <div id="lightbox-caption"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
